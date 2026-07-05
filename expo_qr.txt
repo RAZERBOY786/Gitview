@@ -1,0 +1,5 @@
+Starting project at C:\Users\MD Sahil Johan Islam\OneDrive\Desktop\P1\react native toops\GIT\hub
+React Compiler enabled
+Starting Metro Bundler
+Waiting on http://localhost:8081
+Logs for your project will appear below.
